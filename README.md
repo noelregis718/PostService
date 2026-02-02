@@ -74,7 +74,7 @@ Implemented RESTful APIs following best practices:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/helloGuyzs/PostService.git
+git clone https://github.com/noelregis718/PostService.git
 cd PostService
 ```
 
@@ -369,6 +369,13 @@ mvn test
 - Comprehensive documentation
 - Testing requirements
 
+## Author
+
+**Noel Regis**
+- GitHub: [@noelregis718](https://github.com/noelregis718)
+- Email: noelregis718@gmail.com
+- Repository: [PostService](https://github.com/noelregis718/PostService)
+
 ## Contributing
 
 1. Fork the repository
@@ -380,3 +387,5 @@ mvn test
 ## License
 
 This project is licensed under the MIT License.
+
+Copyright (c) 2026 Noel Regis

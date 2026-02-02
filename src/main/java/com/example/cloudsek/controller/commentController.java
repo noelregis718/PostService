@@ -10,6 +10,14 @@ import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * Comment Controller
+ * Handles CRUD operations for comments with rich text support
+ * 
+ * @author Noel Regis
+ * @email noelregis718@gmail.com
+ * @github noelregis718
+ */
 @RestController
 @RequestMapping("api/comment")
 public class commentController {
@@ -21,33 +29,33 @@ public class commentController {
     private authService authservice;
 
     @PostMapping("/addComment")
-    public commentModel addComment(@RequestBody  @Valid addCommentDto request , HttpServletRequest http) {
+    public commentModel addComment(@RequestBody @Valid addCommentDto request, HttpServletRequest http) {
 
         Integer userId = authservice.getCurrentUserId(http);
-        return commentservice.addComment(request , userId);
+        return commentservice.addComment(request, userId);
     }
 
     @PostMapping("/updateComment/{commentId}")
-    public commentModel updateComment(@PathVariable Integer commentId, @RequestBody  @Valid addCommentDto request , HttpServletRequest http) {
+    public commentModel updateComment(@PathVariable Integer commentId, @RequestBody @Valid addCommentDto request,
+            HttpServletRequest http) {
 
         Integer userId = authservice.getCurrentUserId(http);
-        return commentservice.updateComment( commentId , request , userId);
+        return commentservice.updateComment(commentId, request, userId);
 
     }
 
     @GetMapping("/getComment/{commentId}")
-    public commentModel getComment(@PathVariable Integer commentId , HttpServletRequest http) {
+    public commentModel getComment(@PathVariable Integer commentId, HttpServletRequest http) {
 
         Integer userId = authservice.getCurrentUserId(http);
-        return commentservice.getComment(commentId , userId);
+        return commentservice.getComment(commentId, userId);
     }
-
 
     @DeleteMapping("/deleteComment/{commentId}")
     public responseHandlerDto deleteComment(@PathVariable Integer commentId, HttpServletRequest http) {
 
         Integer userId = authservice.getCurrentUserId(http);
-        return commentservice.deleteComment(commentId , userId);
+        return commentservice.deleteComment(commentId, userId);
     }
 
 }

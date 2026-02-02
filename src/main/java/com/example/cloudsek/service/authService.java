@@ -18,6 +18,14 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Authentication Service
+ * Handles user registration, login, logout, and session management
+ * 
+ * @author Noel Regis
+ * @email noelregis718@gmail.com
+ * @github noelregis718
+ */
 @Service
 public class authService {
 
@@ -61,8 +69,7 @@ public class authService {
             throw new UnauthorizedException("Invalid password. Please try again.");
         }
 
-        UsernamePasswordAuthenticationToken token =
-                new UsernamePasswordAuthenticationToken(username, null, List.of());
+        UsernamePasswordAuthenticationToken token = new UsernamePasswordAuthenticationToken(username, null, List.of());
 
         SecurityContextHolder.getContext().setAuthentication(token);
 

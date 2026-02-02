@@ -12,6 +12,14 @@ import org.springframework.stereotype.Service;
 
 import java.util.Optional;
 
+/**
+ * Comment Service
+ * Implements business logic for comment management with rich text support
+ * 
+ * @author Noel Regis
+ * @email noelregis718@gmail.com
+ * @github noelregis718
+ */
 @Service
 public class commentService {
 

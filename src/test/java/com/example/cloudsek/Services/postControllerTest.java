@@ -1,4 +1,4 @@
-package com.example.cloudsek.controller;
+package com.example.cloudsek.Services;
 
 import com.example.cloudsek.dto.addpostDto;
 import com.example.cloudsek.dto.commentResponse;
@@ -7,6 +7,7 @@ import com.example.cloudsek.dto.responseHandlerDto;
 import com.example.cloudsek.model.postModel;
 import com.example.cloudsek.service.authService;
 import com.example.cloudsek.service.postService;
+import com.example.cloudsek.controller.postController;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.InjectMocks;

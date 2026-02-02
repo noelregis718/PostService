@@ -1,10 +1,11 @@
-package com.example.cloudsek.controller;
+package com.example.cloudsek.Services;
 
 import com.example.cloudsek.dto.addCommentDto;
 import com.example.cloudsek.dto.responseHandlerDto;
 import com.example.cloudsek.model.commentModel;
 import com.example.cloudsek.service.authService;
 import com.example.cloudsek.service.commentService;
+import com.example.cloudsek.controller.commentController;
 import jakarta.servlet.http.HttpServletRequest;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

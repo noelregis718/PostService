@@ -16,6 +16,15 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Post Service
+ * Implements business logic for post management including CRUD operations and
+ * soft delete
+ * 
+ * @author Noel Regis
+ * @email noelregis718@gmail.com
+ * @github noelregis718
+ */
 @Service
 public class postService {
 
